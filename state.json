@@ -1,10 +1,10 @@
 {
-  "last_processed_match_id": 564735,
+  "last_processed_match_id": 564742,
   "last_processed_thesportsdb_event_id": "2594879",
   "last_processed_thesportsdb_event_date": "2026-11-05",
   "streak": {
-    "outcome": "LOSS",
-    "count": 2
+    "outcome": "DRAW",
+    "count": 1
   },
   "last_opponent_by_competition": {
     "UEFA Europa League": {
